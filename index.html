@@ -94,11 +94,11 @@
     </a>
     <nav class="nav" aria-label="Secciones">
       <ol>
-        <li><a href="#metodo"><span class="n">01</span>Método</a></li>
-        <li><a href="#trabajo"><span class="n">02</span>Trabajo</a></li>
-        <li><a href="#pruebas"><span class="n">03</span>Pruebas</a></li>
-        <li><a href="#sobre-mi"><span class="n">04</span>Sobre mí</a></li>
-        <li><a href="#contacto"><span class="n">05</span>Contacto</a></li>
+        <li><a href="#metodo">Método</a></li>
+        <li><a href="#trabajo">Trabajo</a></li>
+        <li><a href="#pruebas">Pruebas</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#contacto">Contacto</a></li>
       </ol>
     </nav>
     <div class="top-acciones">
@@ -115,7 +115,7 @@
     <!-- ===== 00 · HERO — la tesis ===== -->
     <section class="hero cara-blanca" aria-labelledby="titulo">
       <div class="hero-grid">
-        <p class="eyebrow mono"><span class="punto-marker" aria-hidden="true"></span>Sebastián Amarante · Senior QA Engineer · Buenos Aires</p>
+        <p class="eyebrow"><span class="punto-marker" aria-hidden="true"></span>Sebastián Amarante — Senior QA Engineer, Buenos Aires</p>
 
         <h1 id="titulo" class="titulo">
           <span class="titulo-linea">Hago que probar</span>
@@ -150,7 +150,7 @@
               <path d="M28 12 L34 14 L33 8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
             </svg>
           </a>
-          <a class="cta cta-secundario" href="https://www.linkedin.com/in/sebastian-amarante/" rel="me noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="cta cta-secundario" href="https://www.linkedin.com/in/sebastian-amarante/" target="_blank" rel="me noopener">LinkedIn <span aria-hidden="true">↗</span><span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
         </div>
       </div>
       <div class="esquina" aria-hidden="true"></div>
@@ -160,7 +160,7 @@
     <section class="metodo cara-azul" id="metodo" aria-labelledby="metodo-titulo">
       <div class="contenedor">
         <header class="seccion-cabecera">
-          <p class="eyebrow mono"><span class="n">01</span>Método</p>
+          <p class="eyebrow">Método</p>
           <h2 id="metodo-titulo">Diagrama de plegado</h2>
           <p class="seccion-intro">
             Toda infraestructura de testing seria sigue una secuencia. La mía se lee como un diagrama de origami.
@@ -182,7 +182,7 @@
                 <line x1="100" y1="35" x2="100" y2="165" class="montana"/>
                 <line x1="35" y1="100" x2="165" y2="100" class="montana"/>
               </svg>
-              <figcaption><p class="paso-origami mono"><span class="n">01</span>hoja en blanco</p><h3>Test Strategy</h3>
+              <figcaption><p class="paso-origami mono"><span class="n">01</span>Hoja en blanco</p><h3>Test Strategy</h3>
                 <p>Qué se prueba, qué no, y por qué. Matriz de riesgo, alcance por plataforma y diseño de casos antes de escribir una línea: primero se marcan los dobleces.</p>
                 <p class="tags mono">estrategia · matriz de riesgo · diseño de casos</p>
               </figcaption>
@@ -196,7 +196,7 @@
                 <line x1="67" y1="87" x2="100" y2="120" class="valle"/>
                 <line x1="133" y1="87" x2="100" y2="120" class="valle"/>
               </svg>
-              <figcaption><p class="paso-origami mono"><span class="n">02</span>primer doblez</p><h3>Device Infrastructure</h3>
+              <figcaption><p class="paso-origami mono"><span class="n">02</span>Primer doblez</p><h3>Device Infrastructure</h3>
                 <p><strong>Dispositivos reales primero.</strong> Laboratorio físico + device cloud para validar lo que los simuladores no pueden reproducir. Emuladores donde sirven, no donde mienten.</p>
                 <p class="tags mono">iOS · Android · Appium · WebDriverAgent · device cloud</p>
               </figcaption>
@@ -212,7 +212,7 @@
                 <line x1="76" y1="100" x2="100" y2="72" class="valle"/>
                 <line x1="124" y1="100" x2="100" y2="72" class="valle"/>
               </svg>
-              <figcaption><p class="paso-origami mono"><span class="n">03</span>base preliminar</p><h3>CI/CD Automation</h3>
+              <figcaption><p class="paso-origami mono"><span class="n">03</span>Base preliminar</p><h3>CI/CD Automation</h3>
                 <p>El pipeline. Un bot detecta builds nuevas y dispara el workflow correcto: nadie tiene que acordarse de correr nada, y nadie puede olvidarse.</p>
                 <p class="tags mono">GitHub Actions · Jenkins · Docker · detección de releases</p>
               </figcaption>
@@ -227,7 +227,7 @@
                 <line x1="100" y1="185" x2="86" y2="95" class="valle"/>
                 <line x1="100" y1="185" x2="114" y2="95" class="valle"/>
               </svg>
-              <figcaption><p class="paso-origami mono"><span class="n">04</span>base pájaro</p><h3>Parallel Execution</h3>
+              <figcaption><p class="paso-origami mono"><span class="n">04</span>Base pájaro</p><h3>Parallel Execution</h3>
                 <p>Ejecución en paralelo sobre la flota de dispositivos. Determinista, reproducible, con evidencia de cada corrida: captura, log y contexto por resultado.</p>
                 <p class="tags mono">paralelismo · retries controlados · evidencia por resultado</p>
               </figcaption>
@@ -242,7 +242,7 @@
                 <polygon points="65,125 100,95 135,125 100,40" class="borde"/>
                 <line x1="65" y1="125" x2="135" y2="125" class="valle"/>
               </svg>
-              <figcaption><p class="paso-origami mono"><span class="n">05</span>cuello y cola</p><h3>Observability &amp; Reporting</h3>
+              <figcaption><p class="paso-origami mono"><span class="n">05</span>Cuello y cola</p><h3>Observability &amp; Reporting</h3>
                 <p>Resultados a Slack, tendencias, flakiness medido y no tolerado. Cada fallo tiene dueño, evidencia y contexto; cada corrida deja rastro.</p>
                 <p class="tags mono">reportes · Slack · logs internos · métricas de flakiness</p>
               </figcaption>
@@ -251,7 +251,7 @@
           <li class="paso paso-final">
             <figure>
               <svg class="diagrama diagrama-grulla" viewBox="0 0 200 200" aria-hidden="true"><use href="#grulla"/></svg>
-              <figcaption><p class="paso-origami mono"><span class="n">06</span>grulla</p><h3>Release Confidence</h3>
+              <figcaption><p class="paso-origami mono"><span class="n">06</span>Grulla</p><h3>Release Confidence</h3>
                 <p>Release con confianza. La calidad no se declara al final: se construyó en cada doblez anterior. Esto solo cierra.</p>
                 <p class="tags mono">release · confianza · repetir</p>
               </figcaption>
@@ -266,7 +266,7 @@
     <section class="trabajo cara-blanca" id="trabajo" aria-labelledby="trabajo-titulo">
       <div class="contenedor">
         <header class="seccion-cabecera">
-          <p class="eyebrow mono"><span class="n">02</span>Trabajo</p>
+          <p class="eyebrow">Trabajo</p>
           <h2 id="trabajo-titulo">Pruebas de vuelo</h2>
           <p class="seccion-intro">Infraestructura que sostiene equipos reales. Lo abierto está en GitHub; lo demás, en producción.</p>
         </header>
@@ -274,7 +274,7 @@
         <!-- Caso de estudio -->
         <article class="caso" aria-labelledby="caso-titulo">
           <header class="caso-cabecera">
-            <p class="paso-origami mono"><span class="n">001</span>caso de estudio · en producción · código privado</p>
+            <p class="paso-origami mono"><span class="n">001</span>Caso de estudio — en producción, código privado</p>
             <h3 id="caso-titulo">Mobile Test Infrastructure</h3>
             <p class="caso-lede">Infraestructura de regresión móvil para productos de identidad y autenticación, donde un falso negativo cuesta más que un bug visible.</p>
           </header>
@@ -327,10 +327,6 @@
             <span class="indice-meta mono">HTML · CSS · JS</span>
           </li>
         </ol>
-
-        <p class="indice-pie mono">
-          <a href="https://github.com/sebastianamarante" rel="me noopener">Ver todo en GitHub →</a>
-        </p>
       </div>
     </section>
 
@@ -338,7 +334,7 @@
     <section class="pruebas cara-azul" id="pruebas" aria-labelledby="pruebas-titulo">
       <div class="contenedor">
         <header class="seccion-cabecera">
-          <p class="eyebrow mono"><span class="n">03</span>Pruebas</p>
+          <p class="eyebrow">Pruebas</p>
           <h2 id="pruebas-titulo">Esta página se testea a sí misma</h2>
           <p class="seccion-intro">
             No te cuento que hago calidad: te la muestro. Los checks de abajo corren <em>ahora</em> en tu navegador,
@@ -391,7 +387,7 @@
     <section class="sobre cara-blanca" id="sobre-mi" aria-labelledby="sobre-titulo">
       <div class="contenedor sobre-grid">
         <header class="seccion-cabecera">
-          <p class="eyebrow mono"><span class="n">04</span>Sobre mí</p>
+          <p class="eyebrow">Sobre mí</p>
           <h2 id="sobre-titulo">Seba</h2>
         </header>
         <div class="sobre-texto">
@@ -419,13 +415,13 @@
     <!-- ===== 05 · CONTACTO ===== -->
     <section class="contacto cara-azul" id="contacto" aria-labelledby="contacto-titulo">
       <div class="contenedor">
-        <p class="eyebrow mono"><span class="n">05</span>Contacto</p>
+        <p class="eyebrow">Contacto</p>
         <h2 id="contacto-titulo" class="contacto-titulo">¿Tenés algo que<br>tiene que volar?</h2>
         <p class="contacto-lede">Escribime. Respondo en español o en inglés, y siempre con un plan de dobleces.</p>
         <ul class="contacto-links" role="list">
           <!--email_off--><li><a class="link-grande" href="mailto:contact@seba.software"><span class="mono">mail</span> contact@seba.software</a></li><!--/email_off-->
-          <li><a class="link-grande" href="https://www.linkedin.com/in/sebastian-amarante/" rel="me noopener"><span class="mono">linkedin</span> /in/sebastian-amarante</a></li>
-          <li><a class="link-grande" href="https://github.com/sebastianamarante" rel="me noopener"><span class="mono">github</span> @sebastianamarante</a></li>
+          <li><a class="link-grande" href="https://www.linkedin.com/in/sebastian-amarante/" target="_blank" rel="me noopener"><span class="mono">linkedin</span> /in/sebastian-amarante<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></li>
+          <li><a class="link-grande" href="https://github.com/sebastianamarante" target="_blank" rel="me noopener"><span class="mono">github</span> @sebastianamarante<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a></li>
         </ul>
       </div>
     </section>
@@ -438,7 +434,7 @@
         seba<span class="punto" aria-hidden="true">.</span><span class="visually-hidden">.</span>software
       </p>
       <p class="pie-nota mono">Se lee «seba dot software». Hecho a mano: 0 frameworks · 0 dependencias · 0 terceros.</p>
-      <p class="pie-version mono">v3.0 · <time datetime="2026-08-27">ago 2026</time> · <a href="https://github.com/sebastianamarante/seba.software" rel="noopener">código fuente</a> · <a href="/en/" hreflang="en" lang="en" data-idioma="en">English</a></p>
+      <p class="pie-version mono">v3.0 · <time datetime="2026-08-27">ago 2026</time> · <a href="https://github.com/sebastianamarante/seba.software" target="_blank" rel="noopener">código fuente<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> · <a href="/en/" hreflang="en" lang="en" data-idioma="en">English</a></p>
     </div>
   </footer>
 </body>

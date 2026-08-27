@@ -94,11 +94,11 @@
     </a>
     <nav class="nav" aria-label="Sections">
       <ol>
-        <li><a href="#method"><span class="n">01</span>Method</a></li>
-        <li><a href="#work"><span class="n">02</span>Work</a></li>
-        <li><a href="#tests"><span class="n">03</span>Tests</a></li>
-        <li><a href="#about"><span class="n">04</span>About</a></li>
-        <li><a href="#contact"><span class="n">05</span>Contact</a></li>
+        <li><a href="#method">Method</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#tests">Tests</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ol>
     </nav>
     <div class="top-acciones">
@@ -115,7 +115,7 @@
     <!-- ===== 00 · HERO — the thesis ===== -->
     <section class="hero cara-blanca" aria-labelledby="titulo">
       <div class="hero-grid">
-        <p class="eyebrow mono"><span class="punto-marker" aria-hidden="true"></span>Sebastián Amarante · Senior QA Engineer · Buenos Aires</p>
+        <p class="eyebrow"><span class="punto-marker" aria-hidden="true"></span>Sebastián Amarante — Senior QA Engineer, Buenos Aires</p>
 
         <h1 id="titulo" class="titulo">
           <span class="titulo-linea">I make testing</span>
@@ -150,7 +150,7 @@
               <path d="M28 12 L34 14 L33 8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
             </svg>
           </a>
-          <a class="cta cta-secundario" href="https://www.linkedin.com/in/sebastian-amarante/" rel="me noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="cta cta-secundario" href="https://www.linkedin.com/in/sebastian-amarante/" target="_blank" rel="me noopener">LinkedIn <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
         </div>
       </div>
       <div class="esquina" aria-hidden="true"></div>
@@ -160,7 +160,7 @@
     <section class="metodo cara-azul" id="method" aria-labelledby="metodo-titulo">
       <div class="contenedor">
         <header class="seccion-cabecera">
-          <p class="eyebrow mono"><span class="n">01</span>Method</p>
+          <p class="eyebrow">Method</p>
           <h2 id="metodo-titulo">Folding diagram</h2>
           <p class="seccion-intro">
             Every serious test infrastructure follows a sequence. Mine reads like an origami diagram.
@@ -182,7 +182,7 @@
                 <line x1="100" y1="35" x2="100" y2="165" class="montana"/>
                 <line x1="35" y1="100" x2="165" y2="100" class="montana"/>
               </svg>
-              <figcaption><p class="paso-origami mono"><span class="n">01</span>blank sheet</p><h3>Test Strategy</h3>
+              <figcaption><p class="paso-origami mono"><span class="n">01</span>Blank sheet</p><h3>Test Strategy</h3>
                 <p>What gets tested, what doesn't, and why. Risk matrix, scope per platform and case design before a single line is written: the creases are marked first.</p>
                 <p class="tags mono">strategy · risk matrix · case design</p>
               </figcaption>
@@ -196,7 +196,7 @@
                 <line x1="67" y1="87" x2="100" y2="120" class="valle"/>
                 <line x1="133" y1="87" x2="100" y2="120" class="valle"/>
               </svg>
-              <figcaption><p class="paso-origami mono"><span class="n">02</span>first fold</p><h3>Device Infrastructure</h3>
+              <figcaption><p class="paso-origami mono"><span class="n">02</span>First fold</p><h3>Device Infrastructure</h3>
                 <p><strong>Real devices first.</strong> A physical lab plus a device cloud to validate what simulators can't reproduce. Emulators where they help, not where they lie.</p>
                 <p class="tags mono">iOS · Android · Appium · WebDriverAgent · device cloud</p>
               </figcaption>
@@ -212,7 +212,7 @@
                 <line x1="76" y1="100" x2="100" y2="72" class="valle"/>
                 <line x1="124" y1="100" x2="100" y2="72" class="valle"/>
               </svg>
-              <figcaption><p class="paso-origami mono"><span class="n">03</span>preliminary base</p><h3>CI/CD Automation</h3>
+              <figcaption><p class="paso-origami mono"><span class="n">03</span>Preliminary base</p><h3>CI/CD Automation</h3>
                 <p>The pipeline. A bot detects new builds and triggers the right workflow: nobody has to remember to run anything, and nobody can forget.</p>
                 <p class="tags mono">GitHub Actions · Jenkins · Docker · release detection</p>
               </figcaption>
@@ -227,7 +227,7 @@
                 <line x1="100" y1="185" x2="86" y2="95" class="valle"/>
                 <line x1="100" y1="185" x2="114" y2="95" class="valle"/>
               </svg>
-              <figcaption><p class="paso-origami mono"><span class="n">04</span>bird base</p><h3>Parallel Execution</h3>
+              <figcaption><p class="paso-origami mono"><span class="n">04</span>Bird base</p><h3>Parallel Execution</h3>
                 <p>Parallel runs across the device fleet. Deterministic, reproducible, with evidence for every run: screenshot, log and context per result.</p>
                 <p class="tags mono">parallelism · controlled retries · evidence per result</p>
               </figcaption>
@@ -242,7 +242,7 @@
                 <polygon points="65,125 100,95 135,125 100,40" class="borde"/>
                 <line x1="65" y1="125" x2="135" y2="125" class="valle"/>
               </svg>
-              <figcaption><p class="paso-origami mono"><span class="n">05</span>neck and tail</p><h3>Observability &amp; Reporting</h3>
+              <figcaption><p class="paso-origami mono"><span class="n">05</span>Neck and tail</p><h3>Observability &amp; Reporting</h3>
                 <p>Results to Slack, trends, flakiness measured and not tolerated. Every failure has an owner, evidence and context; every run leaves a trace.</p>
                 <p class="tags mono">reports · Slack · internal logs · flakiness metrics</p>
               </figcaption>
@@ -251,7 +251,7 @@
           <li class="paso paso-final">
             <figure>
               <svg class="diagrama diagrama-grulla" viewBox="0 0 200 200" aria-hidden="true"><use href="#grulla"/></svg>
-              <figcaption><p class="paso-origami mono"><span class="n">06</span>crane</p><h3>Release Confidence</h3>
+              <figcaption><p class="paso-origami mono"><span class="n">06</span>Crane</p><h3>Release Confidence</h3>
                 <p>Ship with confidence. Quality isn't declared at the end: it was built into every previous fold. This one just closes.</p>
                 <p class="tags mono">release · confidence · repeat</p>
               </figcaption>
@@ -266,7 +266,7 @@
     <section class="trabajo cara-blanca" id="work" aria-labelledby="trabajo-titulo">
       <div class="contenedor">
         <header class="seccion-cabecera">
-          <p class="eyebrow mono"><span class="n">02</span>Work</p>
+          <p class="eyebrow">Work</p>
           <h2 id="trabajo-titulo">Test flights</h2>
           <p class="seccion-intro">Infrastructure that holds up real teams. What's open is on GitHub; the rest is in production.</p>
         </header>
@@ -274,7 +274,7 @@
         <!-- Case study -->
         <article class="caso" aria-labelledby="caso-titulo">
           <header class="caso-cabecera">
-            <p class="paso-origami mono"><span class="n">001</span>case study · in production · private code</p>
+            <p class="paso-origami mono"><span class="n">001</span>Case study — in production, private code</p>
             <h3 id="caso-titulo">Mobile Test Infrastructure</h3>
             <p class="caso-lede">Mobile regression infrastructure for identity and authentication products, where a false negative costs more than a visible bug.</p>
           </header>
@@ -327,10 +327,6 @@
             <span class="indice-meta mono">HTML · CSS · JS</span>
           </li>
         </ol>
-
-        <p class="indice-pie mono">
-          <a href="https://github.com/sebastianamarante" rel="me noopener">See everything on GitHub →</a>
-        </p>
       </div>
     </section>
 
@@ -338,7 +334,7 @@
     <section class="pruebas cara-azul" id="tests" aria-labelledby="pruebas-titulo">
       <div class="contenedor">
         <header class="seccion-cabecera">
-          <p class="eyebrow mono"><span class="n">03</span>Tests</p>
+          <p class="eyebrow">Tests</p>
           <h2 id="pruebas-titulo">This page tests itself</h2>
           <p class="seccion-intro">
             I don't tell you I do quality: I show you. The checks below run <em>right now</em> in your browser,
@@ -391,7 +387,7 @@
     <section class="sobre cara-blanca" id="about" aria-labelledby="sobre-titulo">
       <div class="contenedor sobre-grid">
         <header class="seccion-cabecera">
-          <p class="eyebrow mono"><span class="n">04</span>About</p>
+          <p class="eyebrow">About</p>
           <h2 id="sobre-titulo">Seba</h2>
         </header>
         <div class="sobre-texto">
@@ -419,13 +415,13 @@
     <!-- ===== 05 · CONTACT ===== -->
     <section class="contacto cara-azul" id="contact" aria-labelledby="contacto-titulo">
       <div class="contenedor">
-        <p class="eyebrow mono"><span class="n">05</span>Contact</p>
+        <p class="eyebrow">Contact</p>
         <h2 id="contacto-titulo" class="contacto-titulo">Got something<br>that has to fly?</h2>
         <p class="contacto-lede">Write to me. I answer in English or Spanish, always with a folding plan.</p>
         <ul class="contacto-links" role="list">
           <!--email_off--><li><a class="link-grande" href="mailto:contact@seba.software"><span class="mono">mail</span> contact@seba.software</a></li><!--/email_off-->
-          <li><a class="link-grande" href="https://www.linkedin.com/in/sebastian-amarante/" rel="me noopener"><span class="mono">linkedin</span> /in/sebastian-amarante</a></li>
-          <li><a class="link-grande" href="https://github.com/sebastianamarante" rel="me noopener"><span class="mono">github</span> @sebastianamarante</a></li>
+          <li><a class="link-grande" href="https://www.linkedin.com/in/sebastian-amarante/" target="_blank" rel="me noopener"><span class="mono">linkedin</span> /in/sebastian-amarante<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a class="link-grande" href="https://github.com/sebastianamarante" target="_blank" rel="me noopener"><span class="mono">github</span> @sebastianamarante<span class="visually-hidden"> (opens in a new tab)</span></a></li>
         </ul>
       </div>
     </section>
@@ -438,7 +434,7 @@
         seba<span class="punto" aria-hidden="true">.</span><span class="visually-hidden">.</span>software
       </p>
       <p class="pie-nota mono">Pronounced "seba dot software". Hand-made: 0 frameworks · 0 dependencies · 0 third parties.</p>
-      <p class="pie-version mono">v3.0 · <time datetime="2026-08-27">Aug 2026</time> · <a href="https://github.com/sebastianamarante/seba.software" rel="noopener">source code</a> · <a href="/" hreflang="es" lang="es" data-idioma="es">Español</a></p>
+      <p class="pie-version mono">v3.0 · <time datetime="2026-08-27">Aug 2026</time> · <a href="https://github.com/sebastianamarante/seba.software" target="_blank" rel="noopener">source code<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="/" hreflang="es" lang="es" data-idioma="es">Español</a></p>
     </div>
   </footer>
 </body>

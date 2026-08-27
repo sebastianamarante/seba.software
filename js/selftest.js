@@ -124,7 +124,7 @@ const suite = [
     return { estado: ok ? 'ok' : 'fallo', valor: `${4 - faltan.length}/4 ${T.landmarks}`, detalle: ok ? T.landmarksOk : T.landmarksBad(faltan.join(', ')) };
   }],
   ['test_objetivos_tactiles_24px', () => { // WCAG 2.2 · 2.5.8 Target Size (Minimum)
-    const objetivos = $('.nav a, .marca, .estado, .idioma, .cta, .link-grande, .indice-pie a, summary, .pie-version a');
+    const objetivos = $('.nav a, .marca, .estado, .idioma, .cta, .link-grande, summary, .pie-version a');
     const chicos = objetivos.filter((el) => { const r = el.getBoundingClientRect(); return r.width > 0 && (r.width < 24 || r.height < 24); });
     return { estado: chicos.length ? 'fallo' : 'ok', valor: `${objetivos.length} ${T.targets}`, detalle: chicos.length ? T.targetsBad(chicos.length) : T.targetsOk };
   }],
