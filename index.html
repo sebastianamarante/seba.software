@@ -1,259 +1,445 @@
 <!DOCTYPE html>
-<html lang="es">
-
+<html lang="es" dir="ltr">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pruebas y Automatización de Aplicaciones Móviles | Seba.Software</title>
-  <meta name="description" content="Ofrecemos pruebas y automatización de aplicaciones móviles de alta calidad, incluyendo un laboratorio con dispositivos reales para asegurar el rendimiento de tu aplicación.">
-  <meta name="keywords" content="pruebas de aplicaciones móviles, automatización de pruebas móviles, laboratorio de pruebas de aplicaciones móviles, pruebas en dispositivos reales, pruebas de rendimiento de aplicaciones móviles">
-  <meta name="author" content="Seba.Software">
-  <link rel="icon" type="image/svg" href="https://raw.githubusercontent.com/sebastianamarante/SA-Design/b5a88ab2ada1ff0324b83fd5064e25511382d2e2/assets/icons/batata.svg">
-  <link rel="stylesheet" href="styles/style.css">
-  <link rel="stylesheet" href="styles/terminal.css">
-  <link rel="stylesheet" href="styles/navbar.css">
-  <link rel="stylesheet" href="styles/section.css">
-  <link rel="stylesheet" href="styles/statistics.css">
-  <link rel="stylesheet" href="styles/carrousel.css">
-  <link rel="stylesheet" href="styles/route.css">
-  <link rel="stylesheet" href="styles/iphone.css">
-  <link rel="stylesheet" href="styles/footer.css">
-  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/jquery.slick/1.6.0/slick.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sebastián Amarante — Senior QA Engineer · Mobile Automation & Test Infrastructure</title>
+  <meta name="description" content="Sebastián Amarante, Senior QA Engineer en Buenos Aires. Infraestructura de pruebas para iOS y Android: dispositivos reales, CI/CD, pytest, Appium, WebDriverAgent. Hago que probar software sea aburrido. Una página que se testea a sí misma.">
+  <meta name="author" content="Sebastián Amarante">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1730" media="(prefers-color-scheme: dark)">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+  <link rel="canonical" href="https://seba.software/">
+  <link rel="alternate" hreflang="es" href="https://seba.software/">
+  <link rel="alternate" hreflang="en" href="https://seba.software/en/">
+  <link rel="alternate" hreflang="x-default" href="https://seba.software/en/">
+  <link rel="alternate" type="text/plain" href="https://seba.software/llms.txt" title="llms.txt">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="seba.software">
+  <meta property="og:title" content="Sebastián Amarante — Hago que probar software sea aburrido.">
+  <meta property="og:description" content="Senior QA Engineer · Mobile Automation & Test Infrastructure. iOS, Android, dispositivos reales, CI/CD. Una página que se testea a sí misma.">
+  <meta property="og:url" content="https://seba.software/">
+  <meta property="og:image" content="https://seba.software/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Grulla de origami geométrica azul con un pliegue amarillo y el texto: Hago que probar software sea aburrido. seba.software">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <script src="/js/lang.js"></script>
+  <link rel="preload" href="/fonts/archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles/main.css">
+  <script type="module" src="/js/main.js"></script>
+  <script type="module" src="/js/selftest.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://seba.software/#sebastian",
+        "name": "Sebastián Amarante",
+        "alternateName": "Seba",
+        "url": "https://seba.software/",
+        "image": "https://seba.software/assets/og.png",
+        "jobTitle": "Senior QA Engineer · Mobile Automation & Test Infrastructure",
+        "worksFor": { "@type": "Organization", "name": "SecureAuth", "url": "https://www.secureauth.com/" },
+        "address": { "@type": "PostalAddress", "addressLocality": "Buenos Aires", "addressCountry": "AR" },
+        "description": "Senior QA Engineer especializado en automatización móvil e infraestructura de testing: iOS y Android sobre dispositivos reales, CI/CD, pytest, Appium, WebDriverAgent. Diseñador gráfico de formación.",
+        "knowsAbout": ["Mobile test automation", "Test infrastructure", "Quality engineering", "iOS", "Android", "Appium", "WebDriverAgent", "pytest", "Python", "TypeScript", "GitHub Actions", "Jenkins", "Docker", "CI/CD", "API testing", "Identity and access management"],
+        "knowsLanguage": ["es", "en"],
+        "sameAs": [
+          "https://github.com/sebastianamarante",
+          "https://www.linkedin.com/in/sebastian-amarante/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://seba.software/#site",
+        "url": "https://seba.software/",
+        "name": "seba.software",
+        "inLanguage": ["es", "en"],
+        "author": { "@id": "https://seba.software/#sebastian" }
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
 
-  <!-- Navbar -->
-  <div class="navbar">
-    <div class="navbar-toggle"></div>
-    <ul class="navbar-links">
-      <li><a href="#inicio">Inicio</a></li>
-      <li><a href="#contacto">Contacto</a></li>
-      <li><a href="#repositorio">Repositorio</a></li>
-      <li><a href="#quienessomos">Quiénes somos</a></li>
-    </ul>
-  </div>
+  <!-- Sprite: la marca. Una grulla geométrica; el pliegue amarillo es el "punto" de seba.software -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="grulla" viewBox="0 0 200 200">
+      <polygon class="grulla-ala2" points="82,104 94,30 108,104"/>
+      <polygon class="grulla-cuerpo" points="100,160 64,118 28,56 20,68 16,60 26,48 76,102 118,24 132,106 172,54 180,60 136,118"/>
+      <polygon class="grulla-pliegue" points="100,160 64,118 76,102 100,124"/>
+    </symbol>
+  </svg>
 
+  <header class="top" id="arriba">
+    <a class="marca" href="#arriba" aria-label="seba.software — inicio">
+      <svg class="marca-icono" width="28" height="28" aria-hidden="true"><use href="#grulla"/></svg>
+      <span class="marca-texto">seba<span class="punto" aria-hidden="true">.</span><span class="visually-hidden">.</span>software</span>
+    </a>
+    <nav class="nav" aria-label="Secciones">
+      <ol>
+        <li><a href="#metodo"><span class="n">01</span>Método</a></li>
+        <li><a href="#trabajo"><span class="n">02</span>Trabajo</a></li>
+        <li><a href="#pruebas"><span class="n">03</span>Pruebas</a></li>
+        <li><a href="#sobre-mi"><span class="n">04</span>Sobre mí</a></li>
+        <li><a href="#contacto"><span class="n">05</span>Contacto</a></li>
+      </ol>
+    </nav>
+    <div class="top-acciones">
+      <a class="idioma mono" href="/en/" hreflang="en" lang="en" data-idioma="en" aria-label="Read in English">EN</a>
+      <a class="estado" href="#pruebas" data-estado aria-live="polite">
+        <span class="estado-punto" aria-hidden="true"></span>
+        <span class="estado-texto">18 checks</span>
+      </a>
+    </div>
+  </header>
 
-  <div class="header">
-    <div class="inner-header flex">
-      <div class="logo-container">
-        <img
-          src="https://raw.githubusercontent.com/sebastianamarante/SA-Design/b5a88ab2ada1ff0324b83fd5064e25511382d2e2/assets/icons/batata.svg"
-          class="logo">
-        <h1>Seba<span class="dot">dot</span>Software</h1>
-      </div>
-      <div class="lottie-container">
-        <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
-        <lottie-player src="https://assets10.lottiefiles.com/packages/lf20_wloxwco0.json" background="transparent"
-          speed="1" style="width: 500px; height: 500px; padding-left: 30vh;" loop autoplay></lottie-player>
-      </div>
-    </div>
+  <main id="contenido">
 
-    <!--Waves Container-->
-    <div class="waves-container">
-      <svg class="waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-        viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
-        <defs>
-          <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
-        </defs>
-        <g class="parallax">
-          <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(255,255,255,0.7)" />
-          <use xlink:href="#gentle-wave" x="48" y="3" fill="rgba(255,255,255,0.5)" />
-          <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(255,255,255,0.5)" />
-          <use xlink:href="#gentle-wave" x="48" y="7" fill="#ffff" />
-        </g>
-      </svg>
-    </div>
-    <!--Waves end-->
-  </div>
-  <!--Header ends-->
+    <!-- ===== 00 · HERO — la tesis ===== -->
+    <section class="hero cara-blanca" aria-labelledby="titulo">
+      <div class="hero-grid">
+        <p class="eyebrow mono"><span class="punto-marker" aria-hidden="true"></span>Sebastián Amarante · Senior QA Engineer · Buenos Aires</p>
 
-  <!--Content starts-->
-  <!-- Body -->
-  <div class="terminal-section" id="inicio">
-    <div class="container">
-      <h1>Optimiza tus aplicaciones <span class="highlight-section">móviles</span> con pruebas <span
-          class="highlight-section">integrales</span></h1>
-      <p>Mejora la calidad y confiabilidad de tus aplicaciones móviles mediante pruebas exhaustivas y precisas en cada
-        etapa de desarrollo.</p>
-    </div>
-    <div class="terminal">
-      <div class="terminal-buttons">
-        <div class="button close"></div>
-        <div class="button minimize"></div>
-        <div class="button expand"></div>
-      </div>
-      <pre id="terminal-output"></pre>
-      <div class="terminal-cursor"></div>
-    </div>
-  </div>
-  <section>
-    <h2>Mejorando la calidad de aplicaciones móviles con nuestro laboratorio de pruebas</h2>
-    <div class="statistics">
-      <div class="statistic">
-        <h3>99%</h3>
-        <p>Reducción en errores críticos</p>
-      </div>
-      <div class="statistic">
-        <h3>+30%</h3>
-        <p>Aumento en la satisfacción del usuario</p>
-      </div>
-      <div class="statistic">
-        <h3>2x</h3>
-        <p>Aumento en la velocidad de lanzamiento</p>
-      </div>
-      <div class="statistic">
-        <h3>80%</h3>
-        <p>Mejora en la eficiencia del código</p>
-      </div>
-    </div>
-  </section>
-  <section class="section-carrousel" id="quienessomos">
-    <h2 style="margin-bottom: 10vh; color: whitesmoke;">Clientes que confían en nosotros</h2>
-    <div class="carousel">
-      <div class="carousel-item">
-        <img src="assets/img/image004.png" class="marcas" srcset="">
-      </div>
-      <div class="carousel-item">
-        <img src="assets/img/image004.png" class="marcas" srcset="">
-      </div>
-  </section>
-  <section id="repositorio">
-    <div class="smartphone">
-      <div class="screen"></div>
-      <div class="speaker"></div>
-    </div>
-    <h2>Descubre nuestra ruta de trabajo</h2>
-    <div class="process-container">
-      <div class="process-step">
-        <div class="card">
-          <i class="fab fa-python card-icon"></i>
-        </div>
-        <div class="arrow-container"></div>
-        <div class="description">
-          <p>Creación de casos de prueba con pytest</p>
-        </div>
-      </div>
-      <div class="process-step">
-        <div class="card">
-          <i class="fab fa-phone card-icon"></i>
-        </div>
-        <div class="arrow-container"></div>
-        <div class="description">
-          <p>Conexión entre dispositivos móviles</p>
-        </div>
-      </div>
-      <div class="process-step second-ps">
-        <div class="card">
-          <i class="fas fa-cloud card-icon"></i>
-        </div>
-        <div class="arrow-container mobile-arrow-container"></div>
-        <div class="description">
-          <p>Dispositivos reales en la nube</p>
-        </div>
-      </div>
-      <div class="process-step second-ps">
-        <div class="card">
-          <i class="fab fa-slack card-icon"></i>
-        </div>
-        <div class="arrow-container mobile-down-arrow" style="visibility: hidden;"></div>
-        <div class="description">
-          <p>Detección de últimas versiones</p>
-        </div>
-      </div>
-    </div>
-    <div class="process-container second-pc" style="margin-top: 10vh;">
-      <div class="process-step" id="step1">
-        <div class="card">
-          <i class="fas fa-check-circle card-icon"></i>
-        </div>
-        <div class="arrow-container-second" style="visibility: collapse;"></div>
-        <div class="description">
-          <p>Revisión y finalización del proceso</p>
-        </div>
-      </div>
-      <div class="process-step" id="step2">
-        <div class="card">
-          <i class="fas fa-chart-line card-icon"></i>
-        </div>
-        <div class="arrow-container-second"></div>
-        <div class="description">
-          <p>Análisis de resultados de pruebas</p>
-        </div>
-      </div>
-      <div class="process-step" id="step3">
-        <div class="card">
-          <i class="fas fa-laptop-code card-icon"></i>
-        </div>
-        <div class="arrow-container-second"></div>
-        <div class="description">
-          <p>Ejecución de casos de prueba en RDC.</p>
-        </div>
-      </div>
-      <div class="process-step" id="step4">
-        <div class="card">
-          <i class="fab fa-github card-icon"></i>
-        </div>
-        <div class="arrow-container-second"></div>
-        <div class="description">
-          <p>Activación de workflow con el bot</p>
-        </div>
-      </div>
-    </div>
-  </section>
+        <h1 id="titulo" class="titulo">
+          <span class="titulo-linea">Hago que probar</span>
+          <span class="titulo-linea titulo-pliegue">software sea aburrido.</span>
+        </h1>
 
-  <footer id="contacto">
-    <div class="footer-content">
-      <div class="logo-container">
-        <img class="footer-logo"
-          src="https://raw.githubusercontent.com/sebastianamarante/SA-Design/b5a88ab2ada1ff0324b83fd5064e25511382d2e2/assets/icons/batata.svg">
+        <p class="subtitulo">Predecible. Automático. Reproducible.</p>
+
+        <p class="lede">
+          <strong>Calidad, pliegue a pliegue.</strong> Una grulla de papel es una secuencia de dobleces exactos:
+          uno mal hecho y no vuela. El software es igual. Construyo infraestructura de testing para iOS y Android
+          que permite entregar con <em>confianza</em> — y la hago visible.
+        </p>
+
+        <dl class="ficha mono" aria-label="Ficha técnica">
+          <div><dt>rol</dt><dd>Senior QA Engineer · Mobile Automation &amp; Test Infrastructure</dd></div>
+          <div><dt>foco</dt><dd>iOS · Android · dispositivos reales · CI/CD</dd></div>
+          <div><dt>base</dt><dd>Buenos Aires, AR · remoto</dd></div>
+          <div><dt>estado</dt><dd data-estado-ficha>18 checks en esta página</dd></div>
+        </dl>
+
+        <div class="hero-grulla" aria-hidden="true">
+          <svg class="grulla-hero" viewBox="0 0 200 200"><use href="#grulla"/></svg>
+          <svg class="grulla-sombra" viewBox="0 0 200 200"><use href="#grulla"/></svg>
+        </div>
+
+        <div class="acciones">
+          <a class="cta" href="#trabajo">
+            <span>Ver el trabajo</span>
+            <svg class="flecha-doblez" width="40" height="24" viewBox="0 0 40 24" aria-hidden="true">
+              <path d="M2 4 C 14 4, 26 4, 34 14" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M28 12 L34 14 L33 8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a class="cta cta-secundario" href="https://www.linkedin.com/in/sebastian-amarante/" rel="me noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
-      <div class="links-container">
-        <a href="https://github.com/sebastianamarante" target="_blank">GitHub</a>
-        <a href="https://www.linkedin.com/in/sebastian-amarante/" target="_blank">LinkedIn</a>
-        <a href="mailto:i.sebastianamarante@gmail.com">Contacto</a>
+      <div class="esquina" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===== 01 · MÉTODO — diagrama de plegado ===== -->
+    <section class="metodo cara-azul" id="metodo" aria-labelledby="metodo-titulo">
+      <div class="contenedor">
+        <header class="seccion-cabecera">
+          <p class="eyebrow mono"><span class="n">01</span>Método</p>
+          <h2 id="metodo-titulo">Diagrama de plegado</h2>
+          <p class="seccion-intro">
+            Toda infraestructura de testing seria sigue una secuencia. La mía se lee como un diagrama de origami.
+          </p>
+          <p class="leyendas mono" aria-label="Leyenda del diagrama">
+            <span class="leyenda"><i class="linea valle"></i> valle</span>
+            <span class="leyenda"><i class="linea montana"></i> montaña</span>
+            <span class="leyenda"><i class="linea borde"></i> borde</span>
+          </p>
+        </header>
+
+        <ol class="pasos" role="list">
+          <li class="paso">
+            <figure>
+              <svg class="diagrama" viewBox="0 0 200 200" aria-hidden="true">
+                <rect x="35" y="35" width="130" height="130" class="borde"/>
+                <line x1="35" y1="35" x2="165" y2="165" class="valle"/>
+                <line x1="165" y1="35" x2="35" y2="165" class="valle"/>
+                <line x1="100" y1="35" x2="100" y2="165" class="montana"/>
+                <line x1="35" y1="100" x2="165" y2="100" class="montana"/>
+              </svg>
+              <figcaption><p class="paso-origami mono"><span class="n">01</span>hoja en blanco</p><h3>Test Strategy</h3>
+                <p>Qué se prueba, qué no, y por qué. Matriz de riesgo, alcance por plataforma y diseño de casos antes de escribir una línea: primero se marcan los dobleces.</p>
+                <p class="tags mono">estrategia · matriz de riesgo · diseño de casos</p>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="paso">
+            <figure>
+              <svg class="diagrama" viewBox="0 0 200 200" aria-hidden="true">
+                <polygon points="100,54 34,120 166,120" class="borde"/>
+                <line x1="100" y1="54" x2="100" y2="120" class="valle"/>
+                <line x1="67" y1="87" x2="100" y2="120" class="valle"/>
+                <line x1="133" y1="87" x2="100" y2="120" class="valle"/>
+              </svg>
+              <figcaption><p class="paso-origami mono"><span class="n">02</span>primer doblez</p><h3>Device Infrastructure</h3>
+                <p><strong>Dispositivos reales primero.</strong> Laboratorio físico + device cloud para validar lo que los simuladores no pueden reproducir. Emuladores donde sirven, no donde mienten.</p>
+                <p class="tags mono">iOS · Android · Appium · WebDriverAgent · device cloud</p>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="paso">
+            <figure>
+              <svg class="diagrama" viewBox="0 0 200 200" aria-hidden="true">
+                <polygon points="100,30 160,100 100,170 40,100" class="borde"/>
+                <line x1="100" y1="30" x2="100" y2="170" class="borde-fina"/>
+                <line x1="100" y1="170" x2="76" y2="100" class="valle"/>
+                <line x1="100" y1="170" x2="124" y2="100" class="valle"/>
+                <line x1="76" y1="100" x2="100" y2="72" class="valle"/>
+                <line x1="124" y1="100" x2="100" y2="72" class="valle"/>
+              </svg>
+              <figcaption><p class="paso-origami mono"><span class="n">03</span>base preliminar</p><h3>CI/CD Automation</h3>
+                <p>El pipeline. Un bot detecta builds nuevas y dispara el workflow correcto: nadie tiene que acordarse de correr nada, y nadie puede olvidarse.</p>
+                <p class="tags mono">GitHub Actions · Jenkins · Docker · detección de releases</p>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="paso">
+            <figure>
+              <svg class="diagrama" viewBox="0 0 200 200" aria-hidden="true">
+                <polygon points="100,20 128,95 100,185 72,95" class="borde"/>
+                <line x1="100" y1="20" x2="100" y2="185" class="borde-fina"/>
+                <line x1="72" y1="95" x2="128" y2="95" class="montana"/>
+                <line x1="100" y1="185" x2="86" y2="95" class="valle"/>
+                <line x1="100" y1="185" x2="114" y2="95" class="valle"/>
+              </svg>
+              <figcaption><p class="paso-origami mono"><span class="n">04</span>base pájaro</p><h3>Parallel Execution</h3>
+                <p>Ejecución en paralelo sobre la flota de dispositivos. Determinista, reproducible, con evidencia de cada corrida: captura, log y contexto por resultado.</p>
+                <p class="tags mono">paralelismo · retries controlados · evidencia por resultado</p>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="paso">
+            <figure>
+              <svg class="diagrama" viewBox="0 0 200 200" aria-hidden="true">
+                <polygon points="100,95 135,125 100,160 65,125" class="borde"/>
+                <polygon points="65,125 100,160 30,60" class="borde"/>
+                <polygon points="135,125 100,160 172,68" class="borde"/>
+                <polygon points="65,125 100,95 135,125 100,40" class="borde"/>
+                <line x1="65" y1="125" x2="135" y2="125" class="valle"/>
+              </svg>
+              <figcaption><p class="paso-origami mono"><span class="n">05</span>cuello y cola</p><h3>Observability &amp; Reporting</h3>
+                <p>Resultados a Slack, tendencias, flakiness medido y no tolerado. Cada fallo tiene dueño, evidencia y contexto; cada corrida deja rastro.</p>
+                <p class="tags mono">reportes · Slack · logs internos · métricas de flakiness</p>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="paso paso-final">
+            <figure>
+              <svg class="diagrama diagrama-grulla" viewBox="0 0 200 200" aria-hidden="true"><use href="#grulla"/></svg>
+              <figcaption><p class="paso-origami mono"><span class="n">06</span>grulla</p><h3>Release Confidence</h3>
+                <p>Release con confianza. La calidad no se declara al final: se construyó en cada doblez anterior. Esto solo cierra.</p>
+                <p class="tags mono">release · confianza · repetir</p>
+              </figcaption>
+            </figure>
+          </li>
+        </ol>
       </div>
-      <p class="footer-text">Descubre el futuro de pruebas móviles automatizadas.</p>
+      <div class="esquina esquina-inversa" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===== 02 · TRABAJO ===== -->
+    <section class="trabajo cara-blanca" id="trabajo" aria-labelledby="trabajo-titulo">
+      <div class="contenedor">
+        <header class="seccion-cabecera">
+          <p class="eyebrow mono"><span class="n">02</span>Trabajo</p>
+          <h2 id="trabajo-titulo">Pruebas de vuelo</h2>
+          <p class="seccion-intro">Infraestructura que sostiene equipos reales. Lo abierto está en GitHub; lo demás, en producción.</p>
+        </header>
+
+        <!-- Caso de estudio -->
+        <article class="caso" aria-labelledby="caso-titulo">
+          <header class="caso-cabecera">
+            <p class="paso-origami mono"><span class="n">001</span>caso de estudio · en producción · código privado</p>
+            <h3 id="caso-titulo">Mobile Test Infrastructure</h3>
+            <p class="caso-lede">Infraestructura de regresión móvil para productos de identidad y autenticación, donde un falso negativo cuesta más que un bug visible.</p>
+          </header>
+
+          <dl class="caso-datos">
+            <div>
+              <dt class="mono">problema</dt>
+              <dd>Regresiones móviles complejas en múltiples dispositivos y versiones de iOS y Android, sobre flujos de autenticación (MFA, passwordless, biometría) que no se pueden validar a mano a cada build.</dd>
+            </div>
+            <div>
+              <dt class="mono">sistema</dt>
+              <dd>
+                <ol class="flujo mono" aria-label="Arquitectura del pipeline">
+                  <li>Detección de release</li>
+                  <li>GitHub Actions</li>
+                  <li>Dispositivos reales</li>
+                  <li>pytest · Appium · WDA</li>
+                  <li>Evidencia · logs</li>
+                  <li>Slack</li>
+                </ol>
+              </dd>
+            </div>
+            <div>
+              <dt class="mono">stack</dt>
+              <dd class="mono caso-stack">Python · pytest · Appium · WebDriverAgent · GitHub Actions · iOS · Android · Slack API</dd>
+            </div>
+            <div>
+              <dt class="mono">escala</dt>
+              <dd>
+                <ul class="caso-escala" role="list">
+                  <li>Cientos de escenarios de regresión</li>
+                  <li>Dispositivos físicos y en la nube</li>
+                  <li>Detección automática de builds</li>
+                  <li>Ejecución en paralelo</li>
+                  <li>Evidencia en cada resultado</li>
+                </ul>
+              </dd>
+            </div>
+          </dl>
+          <p class="caso-nota">Detalle técnico que sí se puede contar: en iOS, algunos flujos van directo contra <strong>WebDriverAgent</strong>, sin capas intermedias — menos latencia, menos puntos de falla, más control.</p>
+        </article>
+
+        <ol class="indice" role="list">
+          <li class="indice-item">
+            <span class="indice-n mono">002</span>
+            <div class="indice-cuerpo">
+              <h3><a href="#pruebas">Esta página</a></h3>
+              <p>Cero dependencias, cero build, cero terceros. Se testea sola en tu navegador y publica el resultado abajo. El código está en GitHub.</p>
+            </div>
+            <span class="indice-meta mono">HTML · CSS · JS</span>
+          </li>
+        </ol>
+
+        <p class="indice-pie mono">
+          <a href="https://github.com/sebastianamarante" rel="me noopener">Ver todo en GitHub →</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== 03 · PRUEBAS — la página se testea sola ===== -->
+    <section class="pruebas cara-azul" id="pruebas" aria-labelledby="pruebas-titulo">
+      <div class="contenedor">
+        <header class="seccion-cabecera">
+          <p class="eyebrow mono"><span class="n">03</span>Pruebas</p>
+          <h2 id="pruebas-titulo">Esta página se testea a sí misma</h2>
+          <p class="seccion-intro">
+            No te cuento que hago calidad: te la muestro. Los checks de abajo corren <em>ahora</em> en tu navegador,
+            contra este documento, con las APIs de Performance y DOM. Nada sale de tu máquina.
+          </p>
+        </header>
+
+        <div class="reporte" data-reporte>
+          <div class="reporte-cabecera mono">
+            <span>$ pytest pagina.spec.js --browser=<span data-navegador>…</span></span>
+            <span class="reporte-resumen" data-resumen>18 checks</span>
+          </div>
+          <!-- Fallback estático (crawlers / sin JS): la lista real la reemplaza js/selftest.js -->
+          <ol class="reporte-lista mono" data-lista aria-live="polite" aria-busy="true">
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_idioma_declarado<small>lang en &lt;html&gt;</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_un_solo_h1<small>un único h1</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_jerarquia_de_encabezados<small>sin niveles salteados</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_imagenes_y_svg_accesibles<small>alt / aria-hidden</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_enlaces_con_nombre<small>texto accesible</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_landmarks_y_skip_link<small>header · nav · main · footer</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_objetivos_tactiles_24px<small>WCAG 2.2 · 2.5.8</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_contraste_de_texto<small>WCAG 2.2 · 1.4.3</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_foco_visible<small>:focus-visible</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_sin_scroll_horizontal<small>scrollWidth ≤ clientWidth</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_cls_menor_a_0_1<small>Core Web Vitals</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_lcp_menor_a_2_5s<small>Core Web Vitals</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_fuentes_propias_cargadas<small>woff2 self-hosted</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_cero_terceros<small>ninguna petición a otro origen</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_peso_total<small>&lt; 400 kB</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_meta_y_datos_estructurados<small>description · canonical · OG · JSON-LD</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_respeta_movimiento_reducido<small>prefers-reduced-motion</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_sin_errores_de_js<small>consola limpia</small></span></li>
+          </ol>
+          <p class="reporte-pie mono" data-pie></p>
+          <noscript><p class="reporte-pie mono">La suite corre con JavaScript. Sin JS esta página funciona igual, completa: los 18 checks listados arriba son los que se ejecutan y se muestran con su resultado real.</p></noscript>
+        </div>
+
+        <details class="reporte-detalle">
+          <summary class="mono">¿Cómo funciona?</summary>
+          <p>Cada check es una función que inspecciona el DOM real o los <code>PerformanceObserver</code> de esta pestaña:
+            jerarquía de encabezados, texto alternativo, tamaño mínimo de objetivos táctiles (WCAG 2.2, 24×24),
+            contraste calculado con <code>getComputedStyle</code>, CLS y LCP medidos, cero peticiones a terceros.
+            Si algo se rompe en un deploy, lo ves acá antes que yo. El código está en <code>/js/selftest.js</code> y la misma suite corre en GitHub Actions en tres viewports.</p>
+        </details>
+      </div>
+      <div class="esquina esquina-inversa" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===== 04 · SOBRE MÍ ===== -->
+    <section class="sobre cara-blanca" id="sobre-mi" aria-labelledby="sobre-titulo">
+      <div class="contenedor sobre-grid">
+        <header class="seccion-cabecera">
+          <p class="eyebrow mono"><span class="n">04</span>Sobre mí</p>
+          <h2 id="sobre-titulo">Seba</h2>
+        </header>
+        <div class="sobre-texto">
+          <p class="sobre-lede">Diseñador gráfico que se volvió ingeniero de calidad. Sigo haciendo lo mismo: mirar con atención y dejar todo en su lugar.</p>
+          <p>Vengo del diseño gráfico —logos, etiquetas, tapas de discos— y en 2021 me pasé al control de calidad de software. No fue un salto tan raro: diseñar y testear son el mismo oficio de ver lo que otros pasan por alto.</p>
+          <p>Empecé automatizando apps móviles con Appium y WebdriverIO; después armé laboratorios de dispositivos reales, pipelines y bots que deciden solos cuándo correr qué. Hoy soy Senior QA Engineer en SecureAuth, software de identidad y autenticación, donde un falso positivo cuesta caro y un falso negativo, más.</p>
+          <p>Me interesa la infraestructura invisible: el bot que dispara la suite, el reporte que llega solo, la métrica de flakiness que nadie quería mirar. Y me interesa que se vea — por eso esta página corre sus propias pruebas.</p>
+        </div>
+        <dl class="sobre-datos mono">
+          <div><dt>mobile</dt><dd>Appium · WebDriverAgent · iOS · Android · dispositivos reales</dd></div>
+          <div><dt>automation</dt><dd>Python · pytest · TypeScript · Selenium · API testing</dd></div>
+          <div><dt>infraestructura</dt><dd>GitHub Actions · Jenkins · Docker · device clouds · Slack API</dd></div>
+          <div><dt>lenguajes</dt><dd>Core: Python · TypeScript/JavaScript<br>También: Dart · Java · Rust</dd></div>
+          <div><dt>idiomas</dt><dd>español (nativo) · inglés (profesional)</dd></div>
+        </dl>
+        <ul class="principios" role="list" aria-label="Principios">
+          <li>Evidencia antes que suposiciones.</li>
+          <li>Automatizar antes que repetir.</li>
+          <li>Reproducible antes que heroico.</li>
+          <li>La calidad se construye, no se inspecciona.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 05 · CONTACTO ===== -->
+    <section class="contacto cara-azul" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="contenedor">
+        <p class="eyebrow mono"><span class="n">05</span>Contacto</p>
+        <h2 id="contacto-titulo" class="contacto-titulo">¿Tenés algo que<br>tiene que volar?</h2>
+        <p class="contacto-lede">Escribime. Respondo en español o en inglés, y siempre con un plan de dobleces.</p>
+        <ul class="contacto-links" role="list">
+          <li><a class="link-grande" href="mailto:contact@seba.software"><span class="mono">mail</span> contact@seba.software</a></li>
+          <li><a class="link-grande" href="https://www.linkedin.com/in/sebastian-amarante/" rel="me noopener"><span class="mono">linkedin</span> /in/sebastian-amarante</a></li>
+          <li><a class="link-grande" href="https://github.com/sebastianamarante" rel="me noopener"><span class="mono">github</span> @sebastianamarante</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie cara-blanca">
+    <div class="contenedor pie-grid">
+      <p class="pie-marca">
+        <svg width="20" height="20" aria-hidden="true"><use href="#grulla"/></svg>
+        seba<span class="punto" aria-hidden="true">.</span><span class="visually-hidden">.</span>software
+      </p>
+      <p class="pie-nota mono">Se lee «seba dot software». Hecho a mano: 0 frameworks · 0 dependencias · 0 terceros.</p>
+      <p class="pie-version mono">v3.0 · <time datetime="2026-08-27">ago 2026</time> · <a href="https://github.com/sebastianamarante/seba.software" rel="noopener">código fuente</a> · <a href="/en/" hreflang="en" lang="en" data-idioma="en">English</a></p>
     </div>
   </footer>
-
-
-  <!--Content ends-->
-  <script src="js/navbar.js"></script>
-  <script src="js/terminal.js"></script>
-  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/jquery.slick/1.6.0/slick.min.js"></script>
-
-  <script>
-    $(document).ready(function () {
-      $('.carousel').slick({
-        centerMode: true,
-        centerPadding: '0',
-        slidesToShow: 1,
-        variableWidth: true,
-        autoplay: true,
-        autoplaySpeed: 2000,
-        speed: 500,
-        infinite: true,
-        cssEase: 'ease-in-out',
-        arrows: false,
-      });
-    });
-  </script>
-  <script>
-    document.querySelector('.navbar-toggle').addEventListener('click', function () {
-      var navbar = document.querySelector('.navbar');
-      if (navbar.classList.contains('show')) {
-        navbar.classList.remove('show');
-      } else {
-        navbar.classList.add('show');
-      }
-    });
-  </script>
-
 </body>
-
 </html>

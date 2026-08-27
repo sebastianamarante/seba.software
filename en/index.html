@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sebastián Amarante — Senior QA Engineer · Mobile Automation & Test Infrastructure</title>
+  <meta name="description" content="Sebastián Amarante, Senior QA Engineer in Buenos Aires. Test infrastructure for iOS and Android: real devices, CI/CD, pytest, Appium, WebDriverAgent. I make testing software boring. A page that tests itself.">
+  <meta name="author" content="Sebastián Amarante">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1730" media="(prefers-color-scheme: dark)">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+  <link rel="canonical" href="https://seba.software/en/">
+  <link rel="alternate" hreflang="en" href="https://seba.software/en/">
+  <link rel="alternate" hreflang="es" href="https://seba.software/">
+  <link rel="alternate" hreflang="x-default" href="https://seba.software/en/">
+  <link rel="alternate" type="text/plain" href="https://seba.software/llms.txt" title="llms.txt">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_AR">
+  <meta property="og:site_name" content="seba.software">
+  <meta property="og:title" content="Sebastián Amarante — I make testing software boring.">
+  <meta property="og:description" content="Senior QA Engineer · Mobile Automation & Test Infrastructure. iOS, Android, real devices, CI/CD. A page that tests itself.">
+  <meta property="og:url" content="https://seba.software/en/">
+  <meta property="og:image" content="https://seba.software/assets/og-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Geometric blue origami crane with a yellow fold and the text: I make testing software boring. seba.software">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <script src="/js/lang.js"></script>
+  <link rel="preload" href="/fonts/archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles/main.css">
+  <script type="module" src="/js/main.js"></script>
+  <script type="module" src="/js/selftest.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://seba.software/#sebastian",
+        "name": "Sebastián Amarante",
+        "alternateName": "Seba",
+        "url": "https://seba.software/en/",
+        "image": "https://seba.software/assets/og-en.png",
+        "jobTitle": "Senior QA Engineer · Mobile Automation & Test Infrastructure",
+        "worksFor": { "@type": "Organization", "name": "SecureAuth", "url": "https://www.secureauth.com/" },
+        "address": { "@type": "PostalAddress", "addressLocality": "Buenos Aires", "addressCountry": "AR" },
+        "description": "Senior QA Engineer specialised in mobile automation and test infrastructure: iOS and Android on real devices, CI/CD, pytest, Appium, WebDriverAgent. Graphic designer by training.",
+        "knowsAbout": ["Mobile test automation", "Test infrastructure", "Quality engineering", "iOS", "Android", "Appium", "WebDriverAgent", "pytest", "Python", "TypeScript", "GitHub Actions", "Jenkins", "Docker", "CI/CD", "API testing", "Identity and access management"],
+        "knowsLanguage": ["es", "en"],
+        "sameAs": [
+          "https://github.com/sebastianamarante",
+          "https://www.linkedin.com/in/sebastian-amarante/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://seba.software/#site",
+        "url": "https://seba.software/",
+        "name": "seba.software",
+        "inLanguage": ["es", "en"],
+        "author": { "@id": "https://seba.software/#sebastian" }
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <!-- Sprite: the mark. A geometric crane; the yellow fold is the "dot" in seba.software -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="grulla" viewBox="0 0 200 200">
+      <polygon class="grulla-ala2" points="82,104 94,30 108,104"/>
+      <polygon class="grulla-cuerpo" points="100,160 64,118 28,56 20,68 16,60 26,48 76,102 118,24 132,106 172,54 180,60 136,118"/>
+      <polygon class="grulla-pliegue" points="100,160 64,118 76,102 100,124"/>
+    </symbol>
+  </svg>
+
+  <header class="top" id="top">
+    <a class="marca" href="#top" aria-label="seba.software — home">
+      <svg class="marca-icono" width="28" height="28" aria-hidden="true"><use href="#grulla"/></svg>
+      <span class="marca-texto">seba<span class="punto" aria-hidden="true">.</span><span class="visually-hidden">.</span>software</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <ol>
+        <li><a href="#method"><span class="n">01</span>Method</a></li>
+        <li><a href="#work"><span class="n">02</span>Work</a></li>
+        <li><a href="#tests"><span class="n">03</span>Tests</a></li>
+        <li><a href="#about"><span class="n">04</span>About</a></li>
+        <li><a href="#contact"><span class="n">05</span>Contact</a></li>
+      </ol>
+    </nav>
+    <div class="top-acciones">
+      <a class="idioma mono" href="/" hreflang="es" lang="es" data-idioma="es" aria-label="Leer en español">ES</a>
+      <a class="estado" href="#tests" data-estado aria-live="polite">
+        <span class="estado-punto" aria-hidden="true"></span>
+        <span class="estado-texto">18 checks</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="content">
+
+    <!-- ===== 00 · HERO — the thesis ===== -->
+    <section class="hero cara-blanca" aria-labelledby="titulo">
+      <div class="hero-grid">
+        <p class="eyebrow mono"><span class="punto-marker" aria-hidden="true"></span>Sebastián Amarante · Senior QA Engineer · Buenos Aires</p>
+
+        <h1 id="titulo" class="titulo">
+          <span class="titulo-linea">I make testing</span>
+          <span class="titulo-linea titulo-pliegue">software boring.</span>
+        </h1>
+
+        <p class="subtitulo">Predictable. Automated. Reproducible.</p>
+
+        <p class="lede">
+          <strong>Quality, fold by fold.</strong> A paper crane is a sequence of exact folds: get one wrong and it won't fly.
+          Software is the same. I build test infrastructure for iOS and Android that lets teams ship with
+          <em>confidence</em> — and I make it visible.
+        </p>
+
+        <dl class="ficha mono" aria-label="Spec sheet">
+          <div><dt>role</dt><dd>Senior QA Engineer · Mobile Automation &amp; Test Infrastructure</dd></div>
+          <div><dt>focus</dt><dd>iOS · Android · real devices · CI/CD</dd></div>
+          <div><dt>base</dt><dd>Buenos Aires, AR · remote</dd></div>
+          <div><dt>status</dt><dd data-estado-ficha>18 checks on this page</dd></div>
+        </dl>
+
+        <div class="hero-grulla" aria-hidden="true">
+          <svg class="grulla-hero" viewBox="0 0 200 200"><use href="#grulla"/></svg>
+          <svg class="grulla-sombra" viewBox="0 0 200 200"><use href="#grulla"/></svg>
+        </div>
+
+        <div class="acciones">
+          <a class="cta" href="#work">
+            <span>View my work</span>
+            <svg class="flecha-doblez" width="40" height="24" viewBox="0 0 40 24" aria-hidden="true">
+              <path d="M2 4 C 14 4, 26 4, 34 14" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M28 12 L34 14 L33 8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a class="cta cta-secundario" href="https://www.linkedin.com/in/sebastian-amarante/" rel="me noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="esquina" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===== 01 · METHOD — folding diagram ===== -->
+    <section class="metodo cara-azul" id="method" aria-labelledby="metodo-titulo">
+      <div class="contenedor">
+        <header class="seccion-cabecera">
+          <p class="eyebrow mono"><span class="n">01</span>Method</p>
+          <h2 id="metodo-titulo">Folding diagram</h2>
+          <p class="seccion-intro">
+            Every serious test infrastructure follows a sequence. Mine reads like an origami diagram.
+          </p>
+          <p class="leyendas mono" aria-label="Diagram legend">
+            <span class="leyenda"><i class="linea valle"></i> valley</span>
+            <span class="leyenda"><i class="linea montana"></i> mountain</span>
+            <span class="leyenda"><i class="linea borde"></i> edge</span>
+          </p>
+        </header>
+
+        <ol class="pasos" role="list">
+          <li class="paso">
+            <figure>
+              <svg class="diagrama" viewBox="0 0 200 200" aria-hidden="true">
+                <rect x="35" y="35" width="130" height="130" class="borde"/>
+                <line x1="35" y1="35" x2="165" y2="165" class="valle"/>
+                <line x1="165" y1="35" x2="35" y2="165" class="valle"/>
+                <line x1="100" y1="35" x2="100" y2="165" class="montana"/>
+                <line x1="35" y1="100" x2="165" y2="100" class="montana"/>
+              </svg>
+              <figcaption><p class="paso-origami mono"><span class="n">01</span>blank sheet</p><h3>Test Strategy</h3>
+                <p>What gets tested, what doesn't, and why. Risk matrix, scope per platform and case design before a single line is written: the creases are marked first.</p>
+                <p class="tags mono">strategy · risk matrix · case design</p>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="paso">
+            <figure>
+              <svg class="diagrama" viewBox="0 0 200 200" aria-hidden="true">
+                <polygon points="100,54 34,120 166,120" class="borde"/>
+                <line x1="100" y1="54" x2="100" y2="120" class="valle"/>
+                <line x1="67" y1="87" x2="100" y2="120" class="valle"/>
+                <line x1="133" y1="87" x2="100" y2="120" class="valle"/>
+              </svg>
+              <figcaption><p class="paso-origami mono"><span class="n">02</span>first fold</p><h3>Device Infrastructure</h3>
+                <p><strong>Real devices first.</strong> A physical lab plus a device cloud to validate what simulators can't reproduce. Emulators where they help, not where they lie.</p>
+                <p class="tags mono">iOS · Android · Appium · WebDriverAgent · device cloud</p>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="paso">
+            <figure>
+              <svg class="diagrama" viewBox="0 0 200 200" aria-hidden="true">
+                <polygon points="100,30 160,100 100,170 40,100" class="borde"/>
+                <line x1="100" y1="30" x2="100" y2="170" class="borde-fina"/>
+                <line x1="100" y1="170" x2="76" y2="100" class="valle"/>
+                <line x1="100" y1="170" x2="124" y2="100" class="valle"/>
+                <line x1="76" y1="100" x2="100" y2="72" class="valle"/>
+                <line x1="124" y1="100" x2="100" y2="72" class="valle"/>
+              </svg>
+              <figcaption><p class="paso-origami mono"><span class="n">03</span>preliminary base</p><h3>CI/CD Automation</h3>
+                <p>The pipeline. A bot detects new builds and triggers the right workflow: nobody has to remember to run anything, and nobody can forget.</p>
+                <p class="tags mono">GitHub Actions · Jenkins · Docker · release detection</p>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="paso">
+            <figure>
+              <svg class="diagrama" viewBox="0 0 200 200" aria-hidden="true">
+                <polygon points="100,20 128,95 100,185 72,95" class="borde"/>
+                <line x1="100" y1="20" x2="100" y2="185" class="borde-fina"/>
+                <line x1="72" y1="95" x2="128" y2="95" class="montana"/>
+                <line x1="100" y1="185" x2="86" y2="95" class="valle"/>
+                <line x1="100" y1="185" x2="114" y2="95" class="valle"/>
+              </svg>
+              <figcaption><p class="paso-origami mono"><span class="n">04</span>bird base</p><h3>Parallel Execution</h3>
+                <p>Parallel runs across the device fleet. Deterministic, reproducible, with evidence for every run: screenshot, log and context per result.</p>
+                <p class="tags mono">parallelism · controlled retries · evidence per result</p>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="paso">
+            <figure>
+              <svg class="diagrama" viewBox="0 0 200 200" aria-hidden="true">
+                <polygon points="100,95 135,125 100,160 65,125" class="borde"/>
+                <polygon points="65,125 100,160 30,60" class="borde"/>
+                <polygon points="135,125 100,160 172,68" class="borde"/>
+                <polygon points="65,125 100,95 135,125 100,40" class="borde"/>
+                <line x1="65" y1="125" x2="135" y2="125" class="valle"/>
+              </svg>
+              <figcaption><p class="paso-origami mono"><span class="n">05</span>neck and tail</p><h3>Observability &amp; Reporting</h3>
+                <p>Results to Slack, trends, flakiness measured and not tolerated. Every failure has an owner, evidence and context; every run leaves a trace.</p>
+                <p class="tags mono">reports · Slack · internal logs · flakiness metrics</p>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="paso paso-final">
+            <figure>
+              <svg class="diagrama diagrama-grulla" viewBox="0 0 200 200" aria-hidden="true"><use href="#grulla"/></svg>
+              <figcaption><p class="paso-origami mono"><span class="n">06</span>crane</p><h3>Release Confidence</h3>
+                <p>Ship with confidence. Quality isn't declared at the end: it was built into every previous fold. This one just closes.</p>
+                <p class="tags mono">release · confidence · repeat</p>
+              </figcaption>
+            </figure>
+          </li>
+        </ol>
+      </div>
+      <div class="esquina esquina-inversa" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===== 02 · WORK ===== -->
+    <section class="trabajo cara-blanca" id="work" aria-labelledby="trabajo-titulo">
+      <div class="contenedor">
+        <header class="seccion-cabecera">
+          <p class="eyebrow mono"><span class="n">02</span>Work</p>
+          <h2 id="trabajo-titulo">Test flights</h2>
+          <p class="seccion-intro">Infrastructure that holds up real teams. What's open is on GitHub; the rest is in production.</p>
+        </header>
+
+        <!-- Case study -->
+        <article class="caso" aria-labelledby="caso-titulo">
+          <header class="caso-cabecera">
+            <p class="paso-origami mono"><span class="n">001</span>case study · in production · private code</p>
+            <h3 id="caso-titulo">Mobile Test Infrastructure</h3>
+            <p class="caso-lede">Mobile regression infrastructure for identity and authentication products, where a false negative costs more than a visible bug.</p>
+          </header>
+
+          <dl class="caso-datos">
+            <div>
+              <dt class="mono">problem</dt>
+              <dd>Complex mobile regressions across many devices and versions of iOS and Android, on authentication flows (MFA, passwordless, biometrics) that cannot be validated by hand on every build.</dd>
+            </div>
+            <div>
+              <dt class="mono">system</dt>
+              <dd>
+                <ol class="flujo mono" aria-label="Pipeline architecture">
+                  <li>Release detection</li>
+                  <li>GitHub Actions</li>
+                  <li>Real devices</li>
+                  <li>pytest · Appium · WDA</li>
+                  <li>Evidence · logs</li>
+                  <li>Slack</li>
+                </ol>
+              </dd>
+            </div>
+            <div>
+              <dt class="mono">stack</dt>
+              <dd class="mono caso-stack">Python · pytest · Appium · WebDriverAgent · GitHub Actions · iOS · Android · Slack API</dd>
+            </div>
+            <div>
+              <dt class="mono">scale</dt>
+              <dd>
+                <ul class="caso-escala" role="list">
+                  <li>Hundreds of regression scenarios</li>
+                  <li>Physical and cloud devices</li>
+                  <li>Automated build detection</li>
+                  <li>Parallel execution</li>
+                  <li>Evidence on every result</li>
+                </ul>
+              </dd>
+            </div>
+          </dl>
+          <p class="caso-nota">A technical detail worth sharing: on iOS, some flows talk directly to <strong>WebDriverAgent</strong> with no intermediate layers — less latency, fewer points of failure, more control.</p>
+        </article>
+
+        <ol class="indice" role="list">
+          <li class="indice-item">
+            <span class="indice-n mono">002</span>
+            <div class="indice-cuerpo">
+              <h3><a href="#tests">This page</a></h3>
+              <p>Zero dependencies, zero build, zero third parties. It tests itself in your browser and publishes the result below. The code is on GitHub.</p>
+            </div>
+            <span class="indice-meta mono">HTML · CSS · JS</span>
+          </li>
+        </ol>
+
+        <p class="indice-pie mono">
+          <a href="https://github.com/sebastianamarante" rel="me noopener">See everything on GitHub →</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== 03 · TESTS — the page tests itself ===== -->
+    <section class="pruebas cara-azul" id="tests" aria-labelledby="pruebas-titulo">
+      <div class="contenedor">
+        <header class="seccion-cabecera">
+          <p class="eyebrow mono"><span class="n">03</span>Tests</p>
+          <h2 id="pruebas-titulo">This page tests itself</h2>
+          <p class="seccion-intro">
+            I don't tell you I do quality: I show you. The checks below run <em>right now</em> in your browser,
+            against this document, using the Performance and DOM APIs. Nothing leaves your machine.
+          </p>
+        </header>
+
+        <div class="reporte" data-reporte>
+          <div class="reporte-cabecera mono">
+            <span>$ pytest page.spec.js --browser=<span data-navegador>…</span></span>
+            <span class="reporte-resumen" data-resumen>18 checks</span>
+          </div>
+          <!-- Static fallback (crawlers / no JS): js/selftest.js replaces this with real results -->
+          <ol class="reporte-lista mono" data-lista aria-live="polite" aria-busy="true">
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_idioma_declarado<small>lang on &lt;html&gt;</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_un_solo_h1<small>a single h1</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_jerarquia_de_encabezados<small>no skipped levels</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_imagenes_y_svg_accesibles<small>alt / aria-hidden</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_enlaces_con_nombre<small>accessible text</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_landmarks_y_skip_link<small>header · nav · main · footer</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_objetivos_tactiles_24px<small>WCAG 2.2 · 2.5.8</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_contraste_de_texto<small>WCAG 2.2 · 1.4.3</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_foco_visible<small>:focus-visible</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_sin_scroll_horizontal<small>scrollWidth ≤ clientWidth</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_cls_menor_a_0_1<small>Core Web Vitals</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_lcp_menor_a_2_5s<small>Core Web Vitals</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_fuentes_propias_cargadas<small>self-hosted woff2</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_cero_terceros<small>no request to another origin</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_peso_total<small>&lt; 400 kB</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_meta_y_datos_estructurados<small>description · canonical · OG · JSON-LD</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_respeta_movimiento_reducido<small>prefers-reduced-motion</small></span></li>
+            <li class="check check-corriendo"><span class="check-icono" aria-hidden="true">○</span><span class="check-nombre">test_sin_errores_de_js<small>clean console</small></span></li>
+          </ol>
+          <p class="reporte-pie mono" data-pie></p>
+          <noscript><p class="reporte-pie mono">The suite runs with JavaScript. Without it this page still works in full: the 18 checks listed above are the ones that run and show their real result.</p></noscript>
+        </div>
+
+        <details class="reporte-detalle">
+          <summary class="mono">How does it work?</summary>
+          <p>Each check is a function that inspects the real DOM or the <code>PerformanceObserver</code>s of this tab:
+            heading hierarchy, alternative text, minimum touch-target size (WCAG 2.2, 24×24),
+            contrast computed from <code>getComputedStyle</code>, measured CLS and LCP, zero third-party requests.
+            If a deploy breaks something, you see it here before I do. The code lives in <code>/js/selftest.js</code> and the same suite runs in GitHub Actions across three viewports.</p>
+        </details>
+      </div>
+      <div class="esquina esquina-inversa" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===== 04 · ABOUT ===== -->
+    <section class="sobre cara-blanca" id="about" aria-labelledby="sobre-titulo">
+      <div class="contenedor sobre-grid">
+        <header class="seccion-cabecera">
+          <p class="eyebrow mono"><span class="n">04</span>About</p>
+          <h2 id="sobre-titulo">Seba</h2>
+        </header>
+        <div class="sobre-texto">
+          <p class="sobre-lede">A graphic designer who became a quality engineer. I still do the same thing: look closely and leave everything in its place.</p>
+          <p>I come from graphic design — logos, labels, album covers — and in 2021 I moved into software quality. It wasn't such a strange jump: designing and testing are the same craft of seeing what others miss.</p>
+          <p>I started automating mobile apps with Appium and WebdriverIO; then I built real-device labs, pipelines and bots that decide on their own when to run what. Today I'm a Senior QA Engineer at SecureAuth, identity and authentication software, where a false positive is expensive and a false negative, more so.</p>
+          <p>I care about the invisible infrastructure: the bot that triggers the suite, the report that arrives on its own, the flakiness metric nobody wanted to look at. And I care that it's visible — which is why this page runs its own tests.</p>
+        </div>
+        <dl class="sobre-datos mono">
+          <div><dt>mobile</dt><dd>Appium · WebDriverAgent · iOS · Android · real devices</dd></div>
+          <div><dt>automation</dt><dd>Python · pytest · TypeScript · Selenium · API testing</dd></div>
+          <div><dt>infrastructure</dt><dd>GitHub Actions · Jenkins · Docker · device clouds · Slack API</dd></div>
+          <div><dt>languages</dt><dd>Core: Python · TypeScript/JavaScript<br>Also: Dart · Java · Rust</dd></div>
+          <div><dt>spoken</dt><dd>Spanish (native) · English (professional)</dd></div>
+        </dl>
+        <ul class="principios" role="list" aria-label="Principles">
+          <li>Evidence over assumptions.</li>
+          <li>Automation over repetition.</li>
+          <li>Reproducibility over heroics.</li>
+          <li>Quality is built, not inspected.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 05 · CONTACT ===== -->
+    <section class="contacto cara-azul" id="contact" aria-labelledby="contacto-titulo">
+      <div class="contenedor">
+        <p class="eyebrow mono"><span class="n">05</span>Contact</p>
+        <h2 id="contacto-titulo" class="contacto-titulo">Got something<br>that has to fly?</h2>
+        <p class="contacto-lede">Write to me. I answer in English or Spanish, always with a folding plan.</p>
+        <ul class="contacto-links" role="list">
+          <li><a class="link-grande" href="mailto:contact@seba.software"><span class="mono">mail</span> contact@seba.software</a></li>
+          <li><a class="link-grande" href="https://www.linkedin.com/in/sebastian-amarante/" rel="me noopener"><span class="mono">linkedin</span> /in/sebastian-amarante</a></li>
+          <li><a class="link-grande" href="https://github.com/sebastianamarante" rel="me noopener"><span class="mono">github</span> @sebastianamarante</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie cara-blanca">
+    <div class="contenedor pie-grid">
+      <p class="pie-marca">
+        <svg width="20" height="20" aria-hidden="true"><use href="#grulla"/></svg>
+        seba<span class="punto" aria-hidden="true">.</span><span class="visually-hidden">.</span>software
+      </p>
+      <p class="pie-nota mono">Pronounced "seba dot software". Hand-made: 0 frameworks · 0 dependencies · 0 third parties.</p>
+      <p class="pie-version mono">v3.0 · <time datetime="2026-08-27">Aug 2026</time> · <a href="https://github.com/sebastianamarante/seba.software" rel="noopener">source code</a> · <a href="/" hreflang="es" lang="es" data-idioma="es">Español</a></p>
+    </div>
+  </footer>
+</body>
+</html>

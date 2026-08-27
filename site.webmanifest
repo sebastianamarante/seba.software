@@ -1,0 +1,14 @@
+{
+  "name": "seba.software — Sebastián Amarante",
+  "short_name": "seba.software",
+  "description": "Senior QA Automation Engineer. Calidad, pliegue a pliegue.",
+  "lang": "es",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#00427e",
+  "icons": [
+    { "src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

@@ -1,0 +1,5 @@
+.DS_Store
+tools/node_modules/
+tools/.shots/
+.claude/settings.local.json
+.claude/worktrees/

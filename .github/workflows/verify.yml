@@ -1,0 +1,29 @@
+name: verify
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  self-test:
+    name: La página se testea a sí misma (3 viewports · dark · motion)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: tools/package-lock.json
+      - run: npm ci --prefix tools
+      # ubuntu-latest trae Google Chrome; playwright-core lo usa con channel 'chrome' sin descargar nada.
+      - run: node tools/shot.mjs --ci
+      - run: node tools/shot.mjs --ci --path /en/ --out tools/.shots/en
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: capturas
+          path: tools/.shots
+          retention-days: 14

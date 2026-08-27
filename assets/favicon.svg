@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <style>
+    .c{fill:#00427e}.a{fill:#00427e;opacity:.55}.p{fill:#ffdd00}
+    @media (prefers-color-scheme:dark){.c{fill:#9ddcf9}.a{fill:#9ddcf9}}
+  </style>
+  <polygon class="a" points="82,104 94,30 108,104"/>
+  <polygon class="c" points="100,160 64,118 28,56 20,68 16,60 26,48 76,102 118,24 132,106 172,54 180,60 136,118"/>
+  <polygon class="p" points="100,160 64,118 76,102 100,124"/>
+</svg>

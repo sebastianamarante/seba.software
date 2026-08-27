@@ -1,0 +1,13 @@
+{
+  "name": "seba-software-tools",
+  "private": true,
+  "type": "module",
+  "description": "Herramientas de verificación (solo desarrollo). El sitio no tiene dependencias en runtime.",
+  "scripts": {
+    "shot": "node shot.mjs",
+    "serve": "python3 -m http.server 8080 --bind 127.0.0.1 --directory .."
+  },
+  "devDependencies": {
+    "playwright-core": "^1.55.0"
+  }
+}
