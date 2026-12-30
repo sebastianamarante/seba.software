@@ -6,6 +6,7 @@ Languages: Spanish (https://seba.software/) and English (https://seba.software/e
 Contact: contact@seba.software · https://www.linkedin.com/in/sebastian-amarante/ · https://github.com/sebastianamarante
 
 ## Sections
+- Payments QA (https://seba.software/qa/ · https://seba.software/en/qa/): six synthetic refund scenarios, an interactive retry demo and a sandbox testing pilot for apps and AI agents.
 - Method (/#metodo · /en/#method): six-step test-infrastructure pipeline presented as an origami folding diagram: Test Strategy, Device Infrastructure, CI/CD Automation, Parallel Execution, Observability & Reporting, Release Confidence.
 - Work (/#trabajo · /en/#work): case study "Mobile Test Infrastructure" (release detection → GitHub Actions → real devices → pytest/Appium/WebDriverAgent → evidence/logs → Slack; hundreds of regression scenarios; in production, private code), Almacén de Limpieza (https://almacendelimpieza.com/, client website: design and development, Jekyll on GitHub Pages) and this page (open source, self-testing).
 - Tests (/#pruebas · /en/#tests): the page runs 18 real checks in the visitor's browser (WCAG 2.2, contrast, CLS, LCP, zero third-party requests) and shows the results.

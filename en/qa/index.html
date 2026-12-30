@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Payments QA for apps and AI agents | Sebastián Amarante</title>
+  <meta name="description" content="Retry a refund after a lost response. Compare two builds and see how I catch duplicate credits before release.">
+  <meta name="author" content="Sebastián Amarante">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1730" media="(prefers-color-scheme: dark)">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+  <link rel="canonical" href="https://seba.software/en/qa/">
+  <link rel="alternate" hreflang="es" href="https://seba.software/qa/">
+  <link rel="alternate" hreflang="en" href="https://seba.software/en/qa/">
+  <link rel="alternate" hreflang="x-default" href="https://seba.software/en/qa/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Payments QA for apps and AI agents | Sebastián Amarante">
+  <meta property="og:description" content="Retry a refund after a lost response. Compare two builds and see how I catch duplicate credits before release.">
+  <meta property="og:url" content="https://seba.software/en/qa/">
+  <meta property="og:image" content="https://seba.software/assets/og-en.png">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles/main.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Payments QA for apps and AI agents", "description": "Retry a refund after a lost response. Compare two builds and see how I catch duplicate credits before release.", "url": "https://seba.software/en/qa/", "provider": {"@type": "Person", "name": "Sebastián Amarante", "url": "https://seba.software/en/"}}</script>
+  <script type="module" src="/js/main.js"></script>
+  <script type="module" src="/js/qa.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <!-- Sprite: the mark. A geometric crane; the yellow fold is the "dot" in seba.software -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="grulla" viewBox="0 0 200 200">
+      <polygon class="grulla-ala2" points="82,104 94,30 108,104"/>
+      <polygon class="grulla-cuerpo" points="100,160 64,118 28,56 20,68 16,60 26,48 76,102 118,24 132,106 172,54 180,60 136,118"/>
+      <polygon class="grulla-pliegue" points="100,160 64,118 76,102 100,124"/>
+    </symbol>
+  </svg>
+
+  <header class="top" id="top">
+    <a class="marca" href="/en/" aria-label="seba.software, home">
+      <svg class="marca-icono" width="28" height="28" aria-hidden="true"><use href="#grulla"/></svg>
+      <span class="marca-texto">seba<span class="punto" aria-hidden="true">.</span><span class="visually-hidden">.</span>software</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <ol>
+        <li><a href="#demo">Demo</a></li>
+        <li><a href="#tests">Tests</a></li>
+        <li><a href="#pilot">Pilot</a></li>
+      </ol>
+    </nav>
+    <div class="top-acciones">
+      <a class="idioma mono" href="/qa/" hreflang="es" lang="es" data-idioma="es" aria-label="Leer en español">ES</a>
+    </div>
+  </header>
+  <main id="content">
+    <section id="demo" class="cara-azul qa-hero" aria-labelledby="qa-title">
+      <div class="contenedor qa-grid">
+        <div class="qa-intro">
+          <p class="mono">Payments QA for apps and AI agents</p>
+          <h1 id="qa-title">One order.<br><em>Two refunds?</em></h1>
+          <p>A customer requests a $25 refund. The credit goes through, but the reply gets lost. See what happens when the app retries.</p>
+          <a class="qa-link" href="#pilot">Test my payment flow</a>
+        </div>
+        <div class="qa-paper cara-blanca">
+          <div class="qa-ticket mono"><span>order #042</span><span>simulation</span></div>
+          <div aria-live="polite" aria-atomic="true">
+            <p class="qa-status" data-screen>Refund successful</p>
+            <div class="qa-amounts">
+              <div data-build="A">Build A<strong>$50</strong><small>2 credits</small></div>
+              <div data-build="B">Build B<strong>$25</strong><small>1 credit</small></div>
+            </div>
+            <p class="qa-note" data-note>Both builds show success after the retry, but A issues a duplicate refund.</p>
+          </div>
+          <button class="qa-retry" type="button" data-retry hidden>Retry the refund</button>
+        </div>
+      </div>
+      <span aria-hidden="true" class="esquina"></span>
+    </section>
+    <section id="tests" class="cara-blanca" aria-labelledby="qa-results">
+      <div class="contenedor qa-grid">
+        <div class="qa-copy">
+          <h2 id="qa-results">The screen tells half the story.</h2>
+          <p>I compare what the customer sees with the recorded credits. This demo allows one full refund per order. Build B remembers which orders have already been credited.</p>
+          <p>I would hold A. B is ready for device and payment integration tests.</p>
+          <p class="qa-fine">Local example with synthetic data. No banks or AI models are connected.</p>
+        </div>
+        <table class="qa-tests">
+          <caption>Results by build</caption>
+          <thead><tr><th scope="col">Scenario</th><th scope="col">A</th><th scope="col">B</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Check the status</th><td data-check="A">Pass</td><td data-check="B">Pass</td></tr>
+            <tr><th scope="row">Cancel before confirming</th><td data-check="A">Pass</td><td data-check="B">Pass</td></tr>
+            <tr><th scope="row">Confirm once</th><td data-check="A">Pass</td><td data-check="B">Pass</td></tr>
+            <tr><th scope="row">Confirm twice</th><td data-check="A">Fail</td><td data-check="B">Pass</td></tr>
+            <tr><th scope="row">Retry after a lost reply</th><td data-check="A">Fail</td><td data-check="B">Pass</td></tr>
+            <tr><th scope="row">Refund two different orders</th><td data-check="A">Pass</td><td data-check="B">Pass</td></tr>
+          </tbody>
+          <tfoot><tr><th scope="row">Tests passed</th><td data-sum="A">4 / 6</td><td data-sum="B">6 / 6</td></tr></tfoot>
+        </table>
+      </div>
+    </section>
+    <section id="pilot" class="cara-azul" aria-labelledby="qa-pilot">
+      <div class="contenedor qa-grid">
+        <div class="qa-copy">
+          <h2 id="qa-pilot">Let’s test one flow in your product.</h2>
+          <p>I’m Sebastián Amarante. I work in mobile QA, APIs and test automation. I also built a wallet on Solana.</p>
+        </div>
+        <div class="qa-copy">
+          <p>We pick a single action in your app or support agent. I run six scenarios in a sandbox with test accounts.</p>
+          <p>You get reproducible evidence, a release recommendation and one retest after a fix.</p>
+          <p>Tell me which action you want to validate.</p>
+          <a class="qa-link" href="mailto:contact@seba.software?subject=Payments%20QA%20pilot">contact@seba.software</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="contenedor pie-grid">
+      <a href="/en/" data-idioma="en" class="qa-back">Back to portfolio</a>
+      <p class="mono">Sebastián Amarante · <time datetime="2026-12-30">Dec 2026</time></p>
+    </div>
+  </footer>
+</body>
+</html>
